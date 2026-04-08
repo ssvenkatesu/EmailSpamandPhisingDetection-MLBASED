@@ -5,6 +5,7 @@ __pycache__/
 
 # Secrets
 .env
+.env.example
 
 # Model artifacts (keep if you want; remove if you prefer committing)
 model/model.pkl
