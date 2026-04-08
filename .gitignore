@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/
+
+# Secrets
+.env
+
+# Model artifacts (keep if you want; remove if you prefer committing)
+model/model.pkl

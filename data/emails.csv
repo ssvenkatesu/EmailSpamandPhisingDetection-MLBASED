@@ -1,0 +1,21 @@
+subject,body,label
+"Account verification required","Dear user, we noticed unusual activity. Please verify your account immediately by logging in at http://example-login-security.com to avoid suspension.",phishing
+"Win a free gift card!","Congratulations! You've been selected to receive a $500 gift card. Click here to claim now and provide your details.",spam
+"Meeting agenda","Hi team, attached is the agenda for tomorrow's meeting. Let me know if you want to add anything.",safe
+"Password reset request","We received a request to reset your password. If this was you, follow the secure link to proceed. If not, ignore this email.",safe
+"Urgent: Invoice overdue","Your invoice is overdue. Pay immediately using the link below to avoid late fees and service interruption.",phishing
+"Limited time offer","Buy now and save 70% on premium software. Offer ends tonight. Unsubscribe anytime.",spam
+"You've been selected","Winner! Claim your reward by completing a short survey. Act now to receive your prize.",spam
+"RE: payroll update","Please review the attached payroll update and confirm by end of day. Thanks.",safe
+"Security alert","Your mailbox storage is full. Sign in to increase quota and prevent message loss: http://mailbox-quota-update.com",phishing
+"Exclusive deal inside","Get cheap meds delivered to your door. No prescription required. Limited offer.",spam
+"Project check-in","Can we reschedule our project check-in to 3 PM? I have a conflict at 2 PM.",safe
+"Document shared with you","A document has been shared. View it here and sign in to access: http://docs-share-signin.com",phishing
+"Important: payment confirmation","Your payment was received. Receipt attached. Contact billing if you have questions.",safe
+"Claim your bonus","You are eligible for a cashback bonus. Click to redeem and enter your bank details.",phishing
+"Newsletter - April","Here is our April newsletter with product updates and upcoming events. Unsubscribe at any time.",safe
+"Final notice","Your account will be closed today unless you verify your identity using the secure portal link.",phishing
+"Hot singles near you","Meet people in your area tonight. Click now to chat and start for free.",spam
+"System maintenance","We will perform scheduled maintenance this weekend. Services may be intermittently unavailable.",safe
+"Urgent: verify login","We detected a new sign-in. Confirm your login details immediately to secure your account.",phishing
+"Flash sale","50% off today only. Use code SAVE50 at checkout. Limited quantities available.",spam
